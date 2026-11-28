@@ -58,3 +58,4 @@
 - patch 57 — quoll tiger — pixel invaders
 - patch 58 — quoll tiger — pixel invaders
 - patch 59 — quoll tiger — pixel invaders
+- patch 60 — quoll tiger — pixel invaders
