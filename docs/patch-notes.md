@@ -80,3 +80,4 @@
 - patch 79 — quoll tiger — pixel invaders
 - patch 80 — quoll tiger — pixel invaders
 - patch 81 — quoll tiger — pixel invaders
+- patch 82 — quoll tiger — pixel invaders
