@@ -68,3 +68,4 @@
 - patch 67 — quoll tiger — pixel invaders
 - patch 68 — quoll tiger — pixel invaders
 - patch 69 — quoll tiger — pixel invaders
+- patch 70 — quoll tiger — pixel invaders
