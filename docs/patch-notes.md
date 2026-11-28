@@ -17,3 +17,4 @@
 - patch 16 — quoll tiger — pixel invaders
 - patch 17 — quoll tiger — pixel invaders
 - patch 18 — quoll tiger — pixel invaders
+- patch 19 — quoll tiger — pixel invaders
