@@ -50,3 +50,4 @@
 - patch 49 — quoll tiger — pixel invaders
 - patch 50 — quoll tiger — pixel invaders
 - patch 51 — quoll tiger — pixel invaders
+- patch 52 — quoll tiger — pixel invaders
