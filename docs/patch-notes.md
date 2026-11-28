@@ -104,3 +104,4 @@
 - patch 103 — quoll tiger — pixel invaders
 - patch 104 — quoll tiger — pixel invaders
 - patch 105 — quoll tiger — pixel invaders
+- patch 106 — quoll tiger — pixel invaders
