@@ -37,3 +37,4 @@
 - patch 36 — quoll tiger — pixel invaders
 - patch 37 — quoll tiger — pixel invaders
 - patch 38 — quoll tiger — pixel invaders
+- patch 39 — quoll tiger — pixel invaders
