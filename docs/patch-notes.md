@@ -24,3 +24,4 @@
 - patch 23 — quoll tiger — pixel invaders
 - patch 24 — quoll tiger — pixel invaders
 - patch 25 — quoll tiger — pixel invaders
+- patch 26 — quoll tiger — pixel invaders
