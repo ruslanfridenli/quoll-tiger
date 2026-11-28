@@ -4,3 +4,4 @@
 - patch 3 — quoll tiger — pixel invaders
 - patch 4 — quoll tiger — pixel invaders
 - patch 5 — quoll tiger — pixel invaders
+- patch 6 — quoll tiger — pixel invaders
