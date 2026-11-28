@@ -71,3 +71,4 @@
 - patch 70 — quoll tiger — pixel invaders
 - patch 71 — quoll tiger — pixel invaders
 - patch 72 — quoll tiger — pixel invaders
+- patch 73 — quoll tiger — pixel invaders
