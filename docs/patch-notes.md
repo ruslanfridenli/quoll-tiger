@@ -33,3 +33,4 @@
 - patch 32 — quoll tiger — pixel invaders
 - patch 33 — quoll tiger — pixel invaders
 - patch 34 — quoll tiger — pixel invaders
+- patch 35 — quoll tiger — pixel invaders
