@@ -42,3 +42,4 @@
 - patch 41 — quoll tiger — pixel invaders
 - patch 42 — quoll tiger — pixel invaders
 - patch 43 — quoll tiger — pixel invaders
+- patch 44 — quoll tiger — pixel invaders
