@@ -84,3 +84,4 @@
 - patch 83 — quoll tiger — pixel invaders
 - patch 84 — quoll tiger — pixel invaders
 - patch 85 — quoll tiger — pixel invaders
+- patch 86 — quoll tiger — pixel invaders
